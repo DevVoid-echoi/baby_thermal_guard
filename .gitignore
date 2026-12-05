@@ -1,3 +1,39 @@
+# ---- macOS / Windows / Linux ----
 .DS_Store
+._*
+Thumbs.db
+desktop.ini
+*~
+
+# ---- Arduino IDE / arduino-cli: file build & firmware ----
 build/
 *.bin
+*.elf
+*.map
+*.hex
+*.o
+*.d
+*.a
+
+# ---- PlatformIO (nếu chuyển sang dùng) ----
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ---- Editor / IDE ----
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# ---- Bí mật: KHÔNG bao giờ commit ----
+# (Blynk.Edgent không cần token trong code; nếu tự thêm file chứa
+#  Wi-Fi/token để test thì đặt tên như dưới để git bỏ qua)
+arduino_secrets.h
+secrets.h
+*.env
+
+# ---- Log / file tạm ----
+*.log
+*.tmp
